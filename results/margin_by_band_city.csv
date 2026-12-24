@@ -1,0 +1,17 @@
+city,band,orders,margin_per_order
+Bengaluru,00-04,10070,-1.77
+Bengaluru,04-12,10267,97.7
+Bengaluru,12-18,16608,98.93
+Bengaluru,18-24,21804,95.16
+Gurugram,00-04,5239,-50.65
+Gurugram,04-12,5413,98.12
+Gurugram,12-18,8958,98.86
+Gurugram,18-24,11399,96.42
+Hyderabad,00-04,5061,-52.14
+Hyderabad,04-12,5523,96.94
+Hyderabad,12-18,8818,97.84
+Hyderabad,18-24,11240,96.68
+Mumbai,00-04,8973,-9.41
+Mumbai,04-12,9342,97.62
+Mumbai,12-18,15250,97.93
+Mumbai,18-24,19761,96.31

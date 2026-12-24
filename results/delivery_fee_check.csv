@@ -1,0 +1,5 @@
+experiment_group,period,avg_fee,promo_pct
+control,Day,15.0,17.87
+control,Night,25.0,18.25
+free_delivery,Day,15.0,17.91
+free_delivery,Night,0.0,18.01

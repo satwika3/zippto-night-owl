@@ -1,0 +1,3 @@
+period,orders,delivered_orders,gmv,refunds,net_gmv,aov,refund_rate_pct,cancel_rate_pct,avg_delivery_min,on_time_pct
+Day,152292,144383.0,83063651.18,1378884.67,81684766.51,575.3,2.77,2.42,9.12,66.58
+Night,32081,29343.0,13940154.26,517112.52,13423041.74,475.08,4.63,3.91,12.51,80.31

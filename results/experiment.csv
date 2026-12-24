@@ -1,0 +1,9 @@
+metric,free,control,diff,ci_low,ci_high,lift_pct,p_value
+night orders per assigned user (Q12),0.7467,0.6501,0.0966,0.067,0.1262,14.85,1.64e-10
+conversion (share with a night order),0.2153,0.2118,0.0035,-0.0043,0.0114,1.67,0.377
+night orders per converted user,3.4685,3.0703,0.3982,0.3291,0.4674,12.97,1.37e-29
+day orders per assigned user,3.4539,3.4213,0.0326,-0.026,0.0912,0.95,0.275
+night margin per assigned user (before store cost),27.8211,40.2984,-12.4774,-14.1554,-10.7993,-30.96,4.11e-48
+all-day margin per assigned user (before store cost),364.3706,371.8357,-7.465,-13.772,-1.158,-2.01,0.0203
+night AOV,475.54,474.54,0.99,-4.04,6.05,0.21,
+night margin per order (before store cost),37.26,61.99,-24.73,-25.88,-23.61,-39.89,

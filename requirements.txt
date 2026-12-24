@@ -1,0 +1,7 @@
+streamlit[pdf]>=1.49
+plotly
+pandas
+numpy
+duckdb
+pyarrow
+altair

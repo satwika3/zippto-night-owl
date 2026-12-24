@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+/*.csv
+/*.zip
+/cleaned/
+/powerbi/
+dashboard/app_old.py
+.env
+.streamlit/secrets.toml

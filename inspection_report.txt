@@ -1,0 +1,125 @@
+
+=== SIZE ===
+Rows: 340,249
+Columns: 15
+Memory: 59.4 MB
+
+=== COLUMNS ===
+           column    type  missing  missing_%  unique                                                         examples
+         order_id     str        0       0.00  336547                                   O0070731 | O0281663 | O0129039
+      customer_id     str        0       0.00   40403                                      C035633 | C000552 | C001505
+         store_id     str        0       0.00      28                                         SGUR06 | SMUM04 | SBEN04
+         rider_id     str        0       0.00     240                                      RGUR039 | RMUM037 | RBEN045
+             city     str        0       0.00      13                                    Gurugram | mumbai | Bengaluru
+       created_at     str        0       0.00  333070 2026-08-24T13:17:47Z | 2026-11-10 18:02:19 | 2026-09-22 07:25:16
+    source_system     str        0       0.00       2                                                 legacy_pos | app
+           status     str        0       0.00       3                                 DELIVERED | REFUNDED | CANCELLED
+              gmv float64        0       0.00  105242                                         675.72 | 491.49 | 953.03
+         discount float64        0       0.00    5120                                              0.0 | 66.98 | 37.76
+     delivery_fee float64        0       0.00       3                                                15.0 | 25.0 | 0.0
+       promo_code     str   280899      82.56       2                                                 SAVE15 | NIGHT15
+ promised_minutes   int64        0       0.00       2                                                          10 | 15
+delivered_minutes float64    18921       5.56      24                                                13.0 | 9.0 | 10.0
+          is_test    bool        0       0.00       2                                                     False | True
+
+=== DUPLICATES ===
+Fully repeated rows: 1,133
+
+=== NUMBER SUMMARY ===
+                      count    mean     std      min     25%     50%     75%     max
+gmv                340249.0  538.10  311.46 -3166.67  362.63  501.25  685.78  4088.4
+discount           340249.0   11.35   25.34     0.00    0.00    0.00    0.00    75.0
+delivery_fee       340249.0   14.24    4.62     0.00   15.00   15.00   15.00    25.0
+promised_minutes   340249.0   10.48    1.47    10.00   10.00   10.00   10.00    15.0
+delivered_minutes  321328.0    9.44    3.45     4.00    7.00    9.00   12.00    27.0
+
+=== VALUES IN 'store_id' ===
+store_id
+SBEN01    17733
+SBEN00    17615
+SBEN03    17615
+SBEN02    17577
+SMUM01    16149
+SMUM02    16039
+SMUM03    15909
+SMUM00    15899
+SBEN06    14867
+SBEN04    14811
+SBEN05    14785
+SMUM06    13562
+SMUM04    13293
+SMUM05    13252
+SGUR02     9379
+SHYD01     9330
+SGUR01     9298
+SHYD02     9275
+SGUR00     9273
+SHYD03     9252
+SGUR03     9234
+SHYD00     9033
+SGUR04     8001
+SGUR06     7920
+SGUR05     7851
+SHYD05     7798
+SHYD06     7787
+SHYD04     7712
+
+=== VALUES IN 'city' ===
+city
+Bengaluru     80300
+Mumbai        72839
+Gurugram      42640
+Hyderabad     42111
+Bombay        15687
+mumbai        15577
+bengaluru     11624
+Bangalore     11578
+BLR           11501
+Gurgaon        9228
+gurugram       9088
+hyderabad      9041
+Hyd            9035
+
+=== VALUES IN 'source_system' ===
+source_system
+app           238025
+legacy_pos    102224
+
+=== VALUES IN 'status' ===
+status
+DELIVERED    321328
+REFUNDED      10128
+CANCELLED      8793
+
+=== VALUES IN 'promo_code' ===
+promo_code
+NaN        280899
+SAVE15      53726
+NIGHT15      5624
+
+=== VALUES IN 'is_test' ===
+is_test
+False    339332
+True        917
+
+=== SQL ROW COUNT ===
+ total_rows
+     340249
+
+=== SQL TABLE STRUCTURE ===
+      column_name column_type
+         order_id     VARCHAR
+      customer_id     VARCHAR
+         store_id     VARCHAR
+         rider_id     VARCHAR
+             city     VARCHAR
+       created_at     VARCHAR
+    source_system     VARCHAR
+           status     VARCHAR
+              gmv      DOUBLE
+         discount      DOUBLE
+     delivery_fee      DOUBLE
+       promo_code     VARCHAR
+ promised_minutes      BIGINT
+delivered_minutes      DOUBLE
+          is_test     BOOLEAN
